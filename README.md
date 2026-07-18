@@ -163,8 +163,3 @@ docker compose up --build
 - **Social Sharing**: Allow users to share their generated cosmic insights on social media.
 - **Advanced Tarot Spreads**: Introduce complex spreads (e.g., Celtic Cross) alongside the standard 3-card draw.
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
