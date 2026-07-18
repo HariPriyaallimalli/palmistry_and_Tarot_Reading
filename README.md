@@ -155,19 +155,6 @@ docker compose up --build
 
 ---
 
-## 📸 Screenshots
-
-*(Replace placeholders with actual screenshots)*
-
-| Dashboard | Tarot Selection |
-| :---: | :---: |
-| ![Dashboard Placeholder](https://via.placeholder.com/400x250?text=Dashboard+View) | ![Tarot Placeholder](https://via.placeholder.com/400x250?text=Interactive+Tarot+Cards) |
-
-| Palm Analysis | PDF Report |
-| :---: | :---: |
-| ![Palm Placeholder](https://via.placeholder.com/400x250?text=Computer+Vision+Analysis) | ![PDF Placeholder](https://via.placeholder.com/400x250?text=Generated+PDF+Report) |
-
----
 
 ## 🔮 Future Improvements
 
