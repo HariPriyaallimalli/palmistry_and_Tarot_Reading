@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cosmic-dark min-h-screen text-white font-sans;
+    background: radial-gradient(circle at 15% 50%, rgba(122, 34, 196, 0.15), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(224, 178, 48, 0.1), transparent 25%),
+                linear-gradient(135deg, #070212 0%, #150930 50%, #030107 100%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cinzel', serif;
+    @apply tracking-wider text-cosmic-gold;
+  }
+}
+
+@layer components {
+  /* Glassmorphism card container */
+  .glass-card {
+    background: rgba(15, 7, 34, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(122, 34, 196, 0.25);
+    @apply rounded-2xl shadow-glass transition-all duration-300;
+  }
+
+  .glass-card:hover {
+    border-color: rgba(122, 34, 196, 0.45);
+    box-shadow: 0 12px 40px 0 rgba(122, 34, 196, 0.3);
+  }
+
+  /* Glassmorphism input components */
+  .glass-input {
+    background: rgba(8, 4, 18, 0.8);
+    border: 1px solid rgba(122, 34, 196, 0.3);
+    @apply rounded-xl px-4 py-3 text-white placeholder-cosmic-dust focus:outline-none focus:border-cosmic-gold focus:ring-1 focus:ring-cosmic-gold transition-all duration-200;
+  }
+
+  /* Interactive button elements */
+  .btn-primary {
+    background: linear-gradient(135deg, #7a22c4 0%, #3b1d75 100%);
+    border: 1px solid rgba(224, 178, 48, 0.2);
+    @apply px-6 py-3 rounded-xl font-medium tracking-wide text-white hover:brightness-110 active:scale-95 transition-all duration-200 shadow-lg;
+  }
+
+  .btn-secondary {
+    background: rgba(15, 7, 34, 0.3);
+    border: 1px solid rgba(122, 34, 196, 0.4);
+    @apply px-6 py-3 rounded-xl font-medium tracking-wide text-cosmic-dust hover:text-white hover:bg-cosmic-purple/20 active:scale-95 transition-all duration-200;
+  }
+
+  .btn-gold {
+    background: linear-gradient(135deg, #e0b230 0%, #a67c00 100%);
+    @apply px-6 py-3 rounded-xl font-bold tracking-wide text-cosmic-dark hover:brightness-110 active:scale-95 transition-all duration-200 shadow-glass-glow;
+  }
+}
